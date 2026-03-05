@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // sentry init must come first
 import "./sentry/init.js";
 

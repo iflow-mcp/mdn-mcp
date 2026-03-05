@@ -1,9 +1,12 @@
 {
-  "name": "@mdn/mcp",
+  "name": "@iflow-mcp/mdn-mcp",
   "version": "0.0.1",
   "repository": "https://github.com/mdn/mcp",
   "type": "module",
   "author": "MDN Web Docs",
+  "bin": {
+    "iflow-mcp_mdn-mcp": "index.js"
+  },
   "license": "MPL-2.0",
   "scripts": {
     "start": "node index.js",
